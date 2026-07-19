@@ -1,0 +1,235 @@
+.hero {
+    padding-top: 64px;
+    min-height: 90vh;
+    background: #FFFDF8;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ── Flower decorations ────────────────────────── */
+.hero-flower {
+    position: absolute;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hero-flower--left {
+    left: -60px;
+    width: 280px;
+}
+
+.hero-flower--right {
+    right: -60px;
+    width: 280px;
+}
+
+.hero-flower img {
+    width: 100%;
+    display: block;
+}
+
+.hero-flower svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ── Main content ──────────────────────────────── */
+.hero-content {
+    width: 90%;
+    max-width: 1360px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 56px;
+    padding: 64px 0 96px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-left {
+    flex: 0 0 44%;
+    max-width: 500px;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* ── Badge ─────────────────────────────────────── */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    background: #FFF6DB;
+    border: 1px solid #F0D870;
+    border-radius: 50px;
+    color: #A07800;
+    font-size: 12.5px;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #F4B400;
+    flex-shrink: 0;
+}
+
+/* ── Heading ───────────────────────────────────── */
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #1A1A1A;
+    letter-spacing: -1px;
+    margin: 0;
+}
+
+.hero h1 span {
+    color: #F4B400;
+}
+
+/* ── Paragraph ─────────────────────────────────── */
+.hero p {
+    margin-top: 18px;
+    color: #666;
+    font-size: 14.5px;
+    line-height: 1.8;
+    max-width: 420px;
+}
+
+/* ── Buttons ───────────────────────────────────── */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #F4B400;
+    color: white;
+    padding: 13px 26px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s, transform .15s;
+    border: none;
+    white-space: nowrap;
+}
+
+.btn-primary:hover {
+    background: #E0A200;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    color: #333;
+    border: 1px solid #E0D5BE;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color .2s, background .2s;
+    white-space: nowrap;
+}
+
+.btn-secondary:hover {
+    border-color: #F4B400;
+    background: #FFFBF0;
+}
+
+.btn-play-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #F4B400;
+    color: white;
+    flex-shrink: 0;
+}
+
+/* ── Dashboard wrapper ─────────────────────────── */
+.hero-dashboard-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 660px;
+}
+
+/* Glow — PNG version */
+.hero-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.75;
+}
+
+/* Glow — CSS fallback */
+.hero-glow-css {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center,
+        rgba(244, 180, 0, 0.22) 0%,
+        rgba(255, 230, 100, 0.14) 40%,
+        rgba(255, 253, 248, 0) 70%);
+    pointer-events: none;
+    z-index: 0;
+    filter: blur(30px);
+}
+
+
+
+.hero-dashboard-placeholder__inner {
+    text-align: center;
+    color: #BBB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.hero-dashboard-placeholder__inner p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #CCC;
+    margin: 0;
+    max-width: none;
+}
+
+.hero-dashboard-placeholder__inner small {
+    font-size: 12px;
+    color: #DDD;
+}
+

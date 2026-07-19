@@ -1,0 +1,167 @@
+/* ═══════════════════════════════════════════════
+   SHARED BOTTOM NAVIGATION — DaisyRisk  (v2)
+   Used by: Dashboard User & Dashboard Public
+   ═══════════════════════════════════════════════ */
+
+/* ── Floating Bottom Nav Container ──────────── */
+.bnav {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 200;
+    width: calc(100% - 48px);
+    max-width: 920px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 22px;
+    box-shadow:
+        0 4px 24px rgba(0, 0, 0, 0.10),
+        0 1px 6px rgba(0, 0, 0, 0.05),
+        0 0 0 1px rgba(244, 180, 0, 0.10);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px;
+    height: 62px;        /* ~70-75px including bottom gap */
+}
+
+/* ── Nav Item ──────────────────────────────── */
+.bnav__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    flex: 1;
+    height: 48px;        /* inner clickable height */
+    margin: 7px 3px;
+    text-decoration: none;
+    color: #B0A898;
+    font-size: 10px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+    border-radius: 14px;
+    transition:
+        color .2s ease,
+        background .2s ease,
+        transform .15s ease;
+    padding: 5px 6px;
+    position: relative;
+    cursor: pointer;
+}
+
+.bnav__item:hover {
+    color: #C08000;
+    background: #FFF8E0;
+    transform: translateY(-1px);
+}
+
+/* ── Active State — filled amber background ── */
+.bnav__item--active {
+    color: #7A5000;
+    background: #F4B400;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(244, 180, 0, 0.30);
+}
+
+.bnav__item--active:hover {
+    color: #5A3A00;
+    background: #E0A400;
+    transform: translateY(-1px);
+}
+
+/* ── Icon Wrapper ──────────────────────────── */
+.bnav__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    transition: transform .15s ease;
+}
+
+.bnav__icon svg {
+    display: block;
+    width: 17px;
+    height: 17px;
+}
+
+.bnav__item:hover .bnav__icon { transform: scale(1.08); }
+
+/* ── Label ─────────────────────────────────── */
+.bnav__label {
+    display: block;
+    line-height: 1;
+    letter-spacing: -0.1px;
+}
+
+/* ── Content padding to prevent overlap ──── */
+.bnav-wrapper {
+    /* nav (62px) + bottom offset (14px) + breathing room (16px) = 92px */
+    padding-bottom: 92px;
+}
+
+/* ═══════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════ */
+@media (max-width: 900px) {
+    .bnav {
+        max-width: calc(100% - 32px);
+        width: calc(100% - 32px);
+    }
+
+    .bnav__item {
+        font-size: 9.5px;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .bnav {
+        width: calc(100% - 24px);
+        bottom: 10px;
+        border-radius: 18px;
+        height: 56px;
+        padding: 0 6px;
+    }
+
+    .bnav__item {
+        font-size: 9px;
+        gap: 2px;
+        margin: 5px 2px;
+        height: 42px;
+        padding: 4px 4px;
+    }
+
+    .bnav__icon svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .bnav-wrapper {
+        padding-bottom: 80px;
+    }
+}
+
+@media (max-width: 600px) {
+    /* On small phones: hide labels, show only icons */
+    .bnav__label {
+        display: none;
+    }
+
+    .bnav {
+        height: 52px;
+    }
+
+    .bnav__item {
+        height: 38px;
+        margin: 7px 2px;
+    }
+
+    .bnav-wrapper {
+        padding-bottom: 72px;
+    }
+}

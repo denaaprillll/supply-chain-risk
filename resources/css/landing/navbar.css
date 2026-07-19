@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #FFFDF8;
+}
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: white;
+    z-index: 1000;
+    padding: 0;
+    border-bottom: 1px solid #F0E8D0;
+    transition: .3s;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1A1A1A;
+    letter-spacing: -0.3px;
+}
+
+.logo-accent {
+    color: #F4B400;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+    align-items: center;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #4A4A4A;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color .2s;
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-menu a:hover {
+    color: #F4B400;
+}
+
+.nav-menu .active {
+    color: #1A1A1A;
+    font-weight: 600;
+}
+
+.nav-menu .active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -4px;
+    width: 24px;
+    height: 2.5px;
+    background: #F4B400;
+    border-radius: 50px;
+}
+
+.nav-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-login {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 20px;
+    border: 1px solid #E8D8B5;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #3A3A3A;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background .2s, border-color .2s;
+    background: transparent;
+}
+
+.btn-login svg {
+    color: #888;
+    flex-shrink: 0;
+}
+
+.btn-login:hover {
+    background: #FFF8E7;
+    border-color: #F4B400;
+}
+
+.btn-start {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 22px;
+    background: #F4B400;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background .2s, transform .1s;
+    border: none;
+}
+
+.btn-start:hover {
+    background: #E0A200;
+    transform: translateY(-1px);
+}

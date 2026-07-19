@@ -1,0 +1,33 @@
+@import "./landing/navbar.css";
+@import "./landing/hero.css";
+@import "./landing/features.css";
+@import "./landing/statistics.css";
+@import "./landing/footer.css";
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFFCF7;
+    color:#2B2B2B;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+}

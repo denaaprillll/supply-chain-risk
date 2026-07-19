@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@import "./landing.css";
+@import "./login.css";
+@import "./register.css";
+@import "./navbar.css";
+@import "./public-dashboard.css";
+@import "./dashboard-user.css";
+
+@source "../../vendor/laravel/framework/views/*.blade.php";
+@source "../../storage/framework/views/*.php";
+
+@theme {
+
+}
+
+@layer base {
+    /* Pastikan font landing tidak di-override Tailwind */
+    body {
+        font-family: 'Poppins', sans-serif;
+    }
+}

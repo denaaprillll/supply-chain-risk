@@ -1,0 +1,68 @@
+.features {
+    padding: 80px 0 90px;
+    background: white;
+}
+
+.features-header {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.features-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1A1A1A;
+    letter-spacing: -0.3px;
+    margin-bottom: 14px;
+}
+
+.features-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #F4B400;
+}
+
+.feature-grid {
+    width: 90%;
+    max-width: 1280px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+.feature-icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #FFF8E1;
+    flex-shrink: 0;
+}
+
+.feature-card h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1A1A1A;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.65;
+    margin: 0;
+}
